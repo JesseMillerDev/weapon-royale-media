@@ -1,0 +1,199 @@
+{
+  "season": 1,
+  "episode": 0,
+  "rules": {
+    "xp_win": 100,
+    "xp_ko": 40,
+    "xp_place": {
+      "2": 50,
+      "3": 35,
+      "4": 25,
+      "5": 15,
+      "6": 10
+    },
+    "xp_per_damage": 0.05,
+    "xp_support_k": 10.0,
+    "catch_up": 0.25,
+    "level_hp": 0.03,
+    "level_dmg": 0.03,
+    "level_cap": 10,
+    "season_length": 10
+  },
+  "fighters": {
+    "SWORD": {
+      "name": "SWORD",
+      "icon": "🗡️",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    },
+    "BOW": {
+      "name": "BOW",
+      "icon": "🏹",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    },
+    "SPEAR": {
+      "name": "SPEAR",
+      "icon": "🔱",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    },
+    "HAMMER": {
+      "name": "HAMMER",
+      "icon": "🔨",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    },
+    "DAGGER": {
+      "name": "DAGGER",
+      "icon": "🔪",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    },
+    "SHIELD": {
+      "name": "SHIELD",
+      "icon": "🛡️",
+      "level": 1,
+      "xp": 0.0,
+      "career": {
+        "matches": 0,
+        "wins": 0,
+        "kos": 0,
+        "dmg_dealt": 0.0,
+        "dmg_taken": 0.0,
+        "best_place": null,
+        "supporters": 0,
+        "biggest_hit": 0.0
+      }
+    }
+  },
+  "episodes": [],
+  "pending": {
+    "episode": 1,
+    "seed": 20245,
+    "seed_hash": "7fbe08d4a6c58603d4254ead80dd762637d8c22299fcb4e0fe3cdde03611b915",
+    "stats": {
+      "SWORD": {
+        "place": 6,
+        "kos": 0,
+        "dmg_dealt": 92.0,
+        "dmg_taken": 312.0,
+        "hits": 8,
+        "biggest_hit": 22.0,
+        "blocks": 0,
+        "survived": 11.72
+      },
+      "BOW": {
+        "place": 4,
+        "kos": 0,
+        "dmg_dealt": 162.0,
+        "dmg_taken": 300.5,
+        "hits": 81,
+        "biggest_hit": 2.0,
+        "blocks": 0,
+        "survived": 28.5
+      },
+      "SPEAR": {
+        "place": 1,
+        "kos": 2,
+        "dmg_dealt": 200.0,
+        "dmg_taken": 295.6,
+        "hits": 25,
+        "biggest_hit": 14.0,
+        "blocks": 0,
+        "survived": 33.61
+      },
+      "HAMMER": {
+        "place": 5,
+        "kos": 0,
+        "dmg_dealt": 55.0,
+        "dmg_taken": 401.1,
+        "hits": 5,
+        "biggest_hit": 15.0,
+        "blocks": 0,
+        "survived": 18.97
+      },
+      "DAGGER": {
+        "place": 2,
+        "kos": 3,
+        "dmg_dealt": 1136.0,
+        "dmg_taken": 289.1,
+        "hits": 64,
+        "biggest_hit": 33.5,
+        "blocks": 0,
+        "survived": 33.61
+      },
+      "SHIELD": {
+        "place": 3,
+        "kos": 0,
+        "dmg_dealt": 196.8,
+        "dmg_taken": 243.5,
+        "hits": 23,
+        "biggest_hit": 17.1,
+        "blocks": 27,
+        "survived": 30.59
+      }
+    },
+    "videos": [
+      "buffer:6b135d15440ea314294805ad",
+      "buffer:6b135d2a791eaf0af2389e8e",
+      "buffer:6b135d2b791eaf0af2389ec0",
+      "buffer:6b135d2b553e4aa09cd30610",
+      "buffer:6b135d2c553e4aa09cd3063a",
+      "buffer:6b135d2d7dfe7571aa13d270",
+      "buffer:6b135d2deaa13026b62522a6"
+    ],
+    "simulated_at": "2026-12-05T22:17:14.375076+00:00"
+  },
+  "counted_comments": []
+}
